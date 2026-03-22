@@ -1,0 +1,14 @@
+[
+    {
+        "bank": "ameria",
+        "info": "{\"bank\": \"Ameria\", \"type\": \"Credits\", \"url\": \"https://ameriabank.am/personal/loans\"},\n    {\"bank\": \"Ameria\", \"type\": \"Deposits\", \"url\": \"https://ameriabank.am/personal/saving\"},\n    {\"bank\": \"Ameria\", \"type\": \"Branches\", \"url\": \"https://ameriabank.am/service-network\"},"
+    },
+    {
+        "bank": "vtb",
+        "info": "{\"bank\": \"VTB\", \"type\": \"Credits\", \"url\": \"https://www.vtb.am/am/credits\"},\n    {\"bank\": \"VTB\", \"type\": \"Deposits\", \"url\": \"https://www.vtb.am/am/deposit\"},\n    {\"bank\": \"VTB\", \"type\": \"Branches\", \"url\": \"https://www.vtb.am/am/map\"},"
+    },
+    {
+        "bank": "fastbank",
+        "info": "{\"bank\": \"Fast Bank\", \"type\": \"Credits\", \"url\": \"https://www.fastbank.am/hy/individual/loans\"},\n    {\"bank\": \"Fast Bank\", \"type\": \"Deposits\", \"url\": \"https://www.fastbank.am/hy/individual/deposits\"},\n    {\"bank\": \"Fast Bank\", \"type\": \"Branches\", \"url\": \"https://www.fastbank.am/hy/branches\"}"
+    }
+]

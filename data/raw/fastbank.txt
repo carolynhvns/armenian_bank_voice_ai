@@ -1,0 +1,3 @@
+    {"bank": "Fast Bank", "type": "Credits", "url": "https://www.fastbank.am/hy/individual/loans"},
+    {"bank": "Fast Bank", "type": "Deposits", "url": "https://www.fastbank.am/hy/individual/deposits"},
+    {"bank": "Fast Bank", "type": "Branches", "url": "https://www.fastbank.am/hy/branches"}

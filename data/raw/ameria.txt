@@ -1,0 +1,3 @@
+    {"bank": "Ameria", "type": "Credits", "url": "https://ameriabank.am/personal/loans"},
+    {"bank": "Ameria", "type": "Deposits", "url": "https://ameriabank.am/personal/saving"},
+    {"bank": "Ameria", "type": "Branches", "url": "https://ameriabank.am/service-network"},

@@ -1,0 +1,3 @@
+    {"bank": "VTB", "type": "Credits", "url": "https://www.vtb.am/am/credits"},
+    {"bank": "VTB", "type": "Deposits", "url": "https://www.vtb.am/am/deposit"},
+    {"bank": "VTB", "type": "Branches", "url": "https://www.vtb.am/am/map"},
